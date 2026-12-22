@@ -1,5 +1,9 @@
 # The Gilded Observatory — Escape Room
 
+[![make.fun · best-escape-room-game-20261221-1600](https://make.fun/badge/best-escape-room-game-20261221-1600.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
+[![rank](https://make.fun/badge/best-escape-room-game-20261221-1600/Sisyphus-19/gilded-observatory/rank.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
+[![reward](https://make.fun/badge/best-escape-room-game-20261221-1600/Sisyphus-19/gilded-observatory/reward.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
+
 A one-room browser escape game. You are locked in a gilded observatory at
 night; dawn seals the door in 5 minutes. Search the room, open three locks
 and escape into the sunrise.
